@@ -1,0 +1,339 @@
+.bgimage{
+    
+background-image: url('ass/irctc.png');
+    
+height: 100%;
+    
+background-repeat: no-repeat;
+    
+background-size: cover;
+    
+background-position: center;
+}
+.logo{
+    
+background: white;
+    
+height: 100px;
+}
+.image1{
+
+width: 100px;
+
+float: left;
+}
+.image2{
+
+}
+.logo a{
+    
+text-decoration: 0;
+    
+margin-right: 58px;
+    
+text-transform: capitalize;
+}
+.logo button{
+
+background: blue;
+
+color: white;
+
+margin-right: 30px;
+
+margin-left: 150px;
+}
+.box{
+
+margin-top: 32px;
+}
+.box i{
+    
+margin-left: 28px;
+}
+.box button{
+    
+background: blue;
+    
+margin-left: 15px;
+}
+.box a{
+    
+text-decoration: 0;
+    
+margin-right: 33px;
+}
+.image1{
+
+float: right;
+
+height: 100px;
+}
+.image2{
+
+float: left;
+
+height: 100px;
+}
+.items{
+           
+margin-top: 50px;
+           
+font-size: 50px;
+           
+display: flex;
+}
+.items i{
+
+border: groove;
+
+border-radius: 100%;
+
+padding: 24px;
+}
+.type1{
+
+float: left;
+
+margin-left: 81px;
+}
+.type1 i{
+
+}
+.type2{
+
+display: inline;
+
+margin-left: 121px;
+}
+.type2 i{
+           
+}
+.h1{
+
+font-size: 24px;
+
+align-items: center;
+
+margin-left: 35px;
+}
+.items1{
+
+font-size: 55px;
+
+margin-top: 74px;
+
+display: flex;
+
+/* border: groove; */
+}
+.items1 i{
+
+border: groove;
+
+border-radius: 100%;
+
+padding: 25px;
+}
+.type3{
+
+/* border: groove; */
+
+margin-left: 73px;
+
+margin-right: 49px;
+}
+.type3 i{
+
+}
+.h2{
+           
+font-size: 26px;
+           
+margin-left: 41px;
+}
+.pnr{
+           
+float: left;
+           
+margin-left: 92px;
+           
+margin-right: 125px;
+}
+.pnr button{
+
+background: #213d77;
+
+color: white;
+
+text-transform: uppercase;
+
+border: 0;
+
+padding: 10px 100px 10px 30px;
+
+font-size: 20px;
+
+font-weight: bold;
+}
+.pnr i{
+           
+margin-left: 10px;
+           
+margin-right: 70px;
+           
+font-size: 20px;
+}
+.chart{
+
+}
+.chart button{
+           background: #213d77;
+           color: white;
+           text-transform: uppercase;
+           border: 0;
+           padding: 10px 66px 10px 30px;
+           font-size: 20px;
+           font-weight: bold;
+}
+.chart i{
+           margin-left: 10px;
+           
+margin-right: 70px;
+           
+font-size: 20px;
+
+}
+.height1{
+
+height: 46px;
+}
+.heading{
+
+height: 39px;
+}
+.heading h1{
+
+text-align: center;
+
+text-transform: capitalize;
+}
+.process{
+           width: 976px;
+           background: orange;
+           margin-top: 53px;
+           margin-left: 18px;
+}
+.height2{
+height: 50px;
+}
+.from{
+
+/* height: 30px; */
+}
+.from input{
+
+width: 360px;
+
+height: 40px;
+
+position: absolute;
+
+margin-left: 41px;
+}
+.from i{
+
+position: relative;
+
+top: 10px;
+
+left: 54px;
+}
+.from label{
+
+position: relative;
+
+top: 10px;
+
+left: 58px;
+
+font-size: 20px;
+
+text-transform: capitalize;
+}
+.date{margin-left: 444px;/* width: 361px; *//* height: 40px; *//* position: absolute; *//* position: relative; *//* top: 10px; *//* left: 10px; */}
+.date input{
+width: 360px;
+height: 40px;
+position: absolute;
+top: 214px;
+float: left;
+margin-left: 49px;
+/* left: 10px; */
+margin-top: 50px;
+}
+.height3{
+
+height: 42px;
+}
+.to{
+
+float: left;
+
+margin-left: 33px;
+}
+.to input{
+
+width: 367px;
+
+height: 40px;
+
+position: absolute;
+}
+.to i{
+
+position: relative;
+
+top: 10px;
+
+left: 13px;
+}
+.to label{
+
+position: relative;
+
+top: 10px;
+
+left: 19px;
+
+font-size: 20px;
+}
+.choose{
+
+margin-left: 489px;
+}
+.choose select{
+height: 40px;
+width: 362px;
+position: absolute;
+padding: 0px 0px 0px 59px;
+margin-top: 0px;
+}
+.choose i{
+           
+position: relative;
+           
+top: 12px;
+           
+left: 13px;
+}
+.icons{
+
+height: 47px;
+}
+.icons i{margin-left: 202px;margin-top: 8px;/* border-radius: 100%; */border: groove;border-radius: 100%;padding: 4px 11px 7px 10px;}
+
+
+
+.testing{
+}
